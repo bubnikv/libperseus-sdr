@@ -56,7 +56,9 @@ static int 				poll_libusb_thread_flag = 0;
 static int				poll_libusb_thread_stop = FALSE;
 
 
+#ifndef PATH_MAX
 #define PATH_MAX 2048
+#endif
 
 static char myPath [PATH_MAX+1] = {0};
 static char appName[PATH_MAX+1] = {0};
